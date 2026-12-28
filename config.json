@@ -1,0 +1,13 @@
+{
+  "seed": 20261127,
+  "samples": 80,
+  "features": 160,
+  "nonzero": 10,
+  "noise_std": 0.03,
+  "lambda_ratios": [0.01, 0.05, 0.1, 0.3, 1.1],
+  "main_lambda_ratio": 0.05,
+  "step_factor": 1.0,
+  "max_iter": 30000,
+  "gap_tolerance": 1e-8,
+  "kkt_tolerance": 1e-6
+}

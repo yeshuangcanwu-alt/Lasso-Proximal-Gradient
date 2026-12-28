@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.vscode/
+.idea/
+results/
+*.zip
+.DS_Store
+Thumbs.db
+研究报告.*
+build_report.py
