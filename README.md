@@ -57,3 +57,22 @@ x_new = np.sign(z) * np.maximum(np.abs(z) - alpha * lam, 0.0)
 对偶间隙给出目标值误差的上界。即使目标值已经接近最优，噪声和正则化仍会使估计系数偏离生成数据时的真实值。为进一步核对实现，程序还用坐标下降求解同一问题，并在另一个已知唯一最优解的例子上检查系数误差。
 
 可以在 `config.json` 中把 `noise_std` 从 0.03 改到 0.1，再运行最后两条命令，比较误选数和恢复误差。以上数值来自单次模拟，浮点运算环境可能影响末位数字。
+
+
+## AI 辅助说明 / AI Assistance
+
+本项目源于最优化方法课程的学习与实践。在完成过程中，
+使用了 OpenAI ChatGPT 和 Codex 辅助理解数学概念、
+推导算法、设计数值实验、编写及调试代码，以及整理研究报告。
+
+项目中的实验结果均由程序实际运行得到，
+相关代码与验证方法已提供，便于复现和进一步学习。
+
+This project was developed as part of my study of
+optimization methods. OpenAI ChatGPT and Codex assisted
+with mathematical explanations, algorithm derivation,
+experimental design, code implementation, debugging,
+and report preparation.
+
+All numerical results were obtained through actual
+program execution.
