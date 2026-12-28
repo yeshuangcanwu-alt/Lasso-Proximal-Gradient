@@ -1,5 +1,7 @@
 # 用近端梯度法求解 Lasso
 
+*Solving Lasso Regression with the Proximal Gradient Method (ISTA)*
+
 在 80 次带噪观测中，能否从 160 个候选变量里找出真正起作用的 10 个？这个 NumPy 实验用近端梯度法（ISTA）求解 Lasso，并分别检查变量选择效果和目标值的最优性。
 
 [阅读完整推导和实验报告（PDF）](report/Lasso.pdf) · [查看求解器](solver.py) · [查看验证方法](verify.py)
